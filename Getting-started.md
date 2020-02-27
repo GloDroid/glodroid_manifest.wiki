@@ -8,6 +8,8 @@
   - [Getting GloDroid sources](#Getting-GloDroid-sources)
   - [Building bootable image](#Building-bootable-image)
   - [Deployment](#Deployment)
+- [Additional options](#Additional-options)
+  - [Android TV](#Android-TV)
 - [Next steps](#Next-steps)
 ---
 
@@ -112,6 +114,25 @@ sync
 - Execute `minicom -D /dev/ttyUSB0` to see bootloader logs from board.
 - Turn your board on.
 - Enjoy launch of Android (or failure to do so).
+
+---
+
+# Additional options
+
+You could also build an alternative Android flavours.  
+At the moment you can only build Android TV.
+
+## Android TV
+
+Android TV is a version of the Android operation system for television and multimedia systems.
+Android TV includes some applications that are only required for Android TV.
+
+To build Android TV, you need to set the `DEVICE_TYPE` variable to `tv`
+***before*** invoking the `make` command:
+```bash
+export DEVICE_TYPE=tv
+make sdcard
+```
 
 ---
 
