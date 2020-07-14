@@ -1,3 +1,5 @@
+### This page is outdated. Please refer to https://github.com/GloDroid/glodroid_manifest/blob/master/README.md
+
 #### Contents
 - [Hardware](#Hardware)
   - [Required hardware](#Required-hardware)
