@@ -27,19 +27,22 @@ atest android.video.cts.VideoEncoderDecoderTest#testAvcGoog0Qual0720x0480 \
 ## LibCamera
 
 ```
-atest VtsHalCameraProviderV2_4TargetTest \
-      VtsHalCameraServiceV2_0TargetTest
+atest \
+  VtsHalCameraProviderV2_4TargetTest \
+  VtsHalCameraServiceV2_0TargetTest
 ```
 
 ## Codecs
 
 ```
-atest vts_mediaCodecs_validate_test \
-      vts_mediaProfiles_validate_test \
-      VtsHalMediaC2V1_0TargetAudioDecTest \
-      VtsHalMediaC2V1_0TargetVideoEncTest \
-      VtsHalMediaC2V1_0TargetVideoDecTest \
-      VtsHalMediaC2V1_0TargetComponentTest
+atest \
+  vts_mediaCodecs_validate_test       \
+  vts_mediaProfiles_validate_test     \
+  dmabufheap-vts-unit-tests           \
+  VtsHalMediaC2V1_0TargetAudioDecTest \
+  VtsHalMediaC2V1_0TargetVideoEncTest \
+  VtsHalMediaC2V1_0TargetVideoDecTest \
+  VtsHalMediaC2V1_0TargetComponentTest
 ```
 
 ## Kernel features:
