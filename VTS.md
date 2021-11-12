@@ -23,3 +23,10 @@ atest android.media.cts.EncodeDecodeTest#testVP8EncodeDecodeVideoFromSurfaceToSu
 atest android.media.cts.EncodeDecodeTest#testEncodeDecodeVideoFromPersistentSurfaceToSurface720p
 atest android.media.cts.EncodeDecodeTest#testVP8EncodeDecodeVideoFromPersistentSurfaceToSurface720p
 ```
+
+## LibCamera
+
+```
+atest VtsHalCameraProviderV2_4TargetTest
+atest VtsHalCameraServiceV2_0TargetTest
+```
