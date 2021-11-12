@@ -34,7 +34,8 @@ atest \
 ```
 atest \
   VtsHalCameraProviderV2_4TargetTest \
-  VtsHalCameraServiceV2_0TargetTest
+  VtsHalCameraServiceV2_0TargetTest \
+  CtsCameraTestCases
 ```
 
 ## Codecs
