@@ -58,3 +58,17 @@ atest \
   vts_kernel_toolchain          \
   vts_kernel_tun_test
 ```
+
+## Treble and VNDK
+
+```
+atest \
+  vts_treble_platform_version_test \
+  vts_treble_sys_prop_test         \
+  vts_treble_vintf_framework_test  \
+  vts_treble_vintf_vendor_test     \
+  vts_vndk_abi_test                \
+  vts_vndk_dependency_test         \
+  vts_vndk_files_test              \
+  vts_compatibilityMatrix_validate_test
+```
