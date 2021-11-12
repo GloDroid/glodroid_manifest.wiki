@@ -38,7 +38,6 @@ atest \
 atest \
   vts_mediaCodecs_validate_test       \
   vts_mediaProfiles_validate_test     \
-  dmabufheap-vts-unit-tests           \
   VtsHalMediaC2V1_0TargetAudioDecTest \
   VtsHalMediaC2V1_0TargetVideoEncTest \
   VtsHalMediaC2V1_0TargetVideoDecTest \
@@ -59,7 +58,8 @@ atest \
   vts_kernel_net_tests          \
   vts_kernel_proc_file_api_test \
   vts_kernel_toolchain          \
-  vts_kernel_tun_test
+  vts_kernel_tun_test           \
+  dmabufheap-vts-unit-tests
 ```
 
 ## Treble and VNDK
