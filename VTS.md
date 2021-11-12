@@ -41,3 +41,20 @@ atest vts_mediaCodecs_validate_test \
       VtsHalMediaC2V1_0TargetVideoDecTest \
       VtsHalMediaC2V1_0TargetComponentTest
 ```
+
+## Kernel features:
+
+```
+atest \
+  KernelApiSysfsTest            \
+  KernelDynamicPartitionsTest   \
+  KernelLibcutilsTest           \
+  KernelSelinuxFileApiTest      \
+  vts_kernel_checkpoint_test    \
+  vts_kernel_encryption_test    \
+  vts_kernel_loopconfig_test    \
+  vts_kernel_net_tests          \
+  vts_kernel_proc_file_api_test \
+  vts_kernel_toolchain          \
+  vts_kernel_tun_test
+```
