@@ -11,17 +11,22 @@ run retry --retry <initial results index> --retry-type NOT_EXECUTED
 
 ## Minigbm
 
-`atest VtsHalGraphicsMapperV4_0TargetTest`
+```
+atest \
+  VtsHalGraphicsMapperV4_0TargetTest \
+  CtsNativeHardwareTestCases
+```
 
 #### Suggested by Gurchetan Singh (Chromium OS) for minigbm testing:
 
 ```
-atest android.video.cts.VideoEncoderDecoderTest#testAvcGoog0Qual0720x0480 \
-      android.video.cts.VideoEncoderDecoderTest#testAvcGoog0Qual1280x0720 \
-      android.video.cts.VideoEncoderDecoderTest#testAvcGoog0Qual1920x1080 \
-      android.media.cts.EncodeDecodeTest#testVP8EncodeDecodeVideoFromSurfaceToSurface720p \
-      android.media.cts.EncodeDecodeTest#testEncodeDecodeVideoFromPersistentSurfaceToSurface720p \
-      android.media.cts.EncodeDecodeTest#testVP8EncodeDecodeVideoFromPersistentSurfaceToSurface720p
+atest \
+  android.video.cts.VideoEncoderDecoderTest#testAvcGoog0Qual0720x0480 \
+  android.video.cts.VideoEncoderDecoderTest#testAvcGoog0Qual1280x0720 \
+  android.video.cts.VideoEncoderDecoderTest#testAvcGoog0Qual1920x1080 \
+  android.media.cts.EncodeDecodeTest#testVP8EncodeDecodeVideoFromSurfaceToSurface720p \
+  android.media.cts.EncodeDecodeTest#testEncodeDecodeVideoFromPersistentSurfaceToSurface720p \
+  android.media.cts.EncodeDecodeTest#testVP8EncodeDecodeVideoFromPersistentSurfaceToSurface720p
 ```
 
 ## LibCamera
