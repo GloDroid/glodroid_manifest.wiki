@@ -12,5 +12,5 @@ run retry --retry <initial results index> --retry-type NOT_EXECUTED
 
 Suggested by Gurchetan Singh (chromium os) for minigbm testing:
 
-atest CtsViewTestCases:SurfaceViewSyncTest
-atest CtsVideoTestCases
+- atest CtsViewTestCases:SurfaceViewSyncTest
+- atest CtsVideoTestCases
