@@ -81,3 +81,23 @@ atest \
   vts_vndk_files_test              \
   vts_compatibilityMatrix_validate_test
 ```
+
+## Bootloader and firmware
+
+```
+atest \
+  FirmwareBootHeaderVerification    \
+  FirmwareDtboVerification          \
+  FastbootGetvarUserspaceTest       \
+  FastbootVerifyUserspaceTest       \
+  fuzzy_fastboot                    \
+  VtsBootconfigTest                 \
+  vts_generic_boot_image_test       \
+  vts_gsi_boot_test                 \
+  VtsHalBootV1_0TargetTest          \
+  VtsHalBootV1_1TargetTest          \
+  VtsHalBootV1_2TargetTest          \
+  ufdt_verify_overlay               \
+  ApkVerityTest                     \
+  vts_security_avb_test
+```
