@@ -48,7 +48,10 @@ atest \
   VtsHalMediaC2V1_0TargetAudioDecTest \
   VtsHalMediaC2V1_0TargetVideoEncTest \
   VtsHalMediaC2V1_0TargetVideoDecTest \
-  VtsHalMediaC2V1_0TargetComponentTest
+  VtsHalMediaC2V1_0TargetComponentTest \
+  CtsVideoTestCases \
+  CtsVideoTestCases \
+  CtsVideoTestCases.video
 ```
 
 ## Kernel features:
