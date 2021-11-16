@@ -14,7 +14,8 @@ run retry --retry <initial results index> --retry-type NOT_EXECUTED
 ```
 atest \
   VtsHalGraphicsMapperV4_0TargetTest \
-  CtsNativeHardwareTestCases
+  CtsNativeHardwareTestCases \
+  android.hardware.cts.HardwareBufferTest
 ```
 
 #### Suggested by Gurchetan Singh (Chromium OS) for minigbm testing:
