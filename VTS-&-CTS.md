@@ -53,6 +53,13 @@ atest \
   CtsVideoTestCases \
   CtsVideoTestCases.video
 ```
+## Graphics:
+
+```
+atest \
+  CtsOpenGLTestCases \
+  CtsDeqpTestCases \
+```
 
 ## Kernel features:
 
