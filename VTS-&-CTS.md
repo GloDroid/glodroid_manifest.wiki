@@ -2,8 +2,10 @@
 
 https://source.android.com/compatibility/vts
 
-- Continue failed VTS:
+## Continue failed VTS
+
 ```
+# Use --retry-type NOT_EXECUTED for skip test which hangs a setup
 $ vts-tradefed
 list results
 run retry --retry <initial results index> --retry-type NOT_EXECUTED
