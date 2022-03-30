@@ -3,9 +3,9 @@ Dear community,
 My name is Roman Stratiienko and I am both the author of GloDroid idea and main contributor.
 
 GlobalLogic's mission to create Android BSP for accessible SBCs and use  
-it for educational purposes was accomplished in 2020-2021.
+it for educational purposes was accomplished in 2021.
 
-Currently I am contributing to GloDroid in my free time and using  
+Further extending of the project is done mostly by me in my free time and I'm using  
 my own money to buy equipment that is necessary to keep the project running.
 
 You can support this project by joining as an engineer or by sending me  
