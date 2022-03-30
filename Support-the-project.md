@@ -9,7 +9,7 @@ Currently I am contributing to GloDroid in my free time and using
 my own money to buy equipment that is necessary to keep the project running.
 
 You can support this project by joining as an engineer or by sending me  
-some money, which I will use to buy more equipment to automate testing,  
+some funds, which I will use to buy more equipment to automate testing,  
 extend coverage, etc.
 
 Thank you for your time.
