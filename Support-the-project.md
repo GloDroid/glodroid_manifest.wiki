@@ -14,4 +14,6 @@ extend coverage, etc.
 
 Thank you for your time.
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?hosted_button_id=2G24S76SDPGP2)
+Please send funds to r.stratiienko@gmail.com
+ using [![Donate](https://img.shields.io/badge/PayPal-green.svg)](https://www.paypal.com/)
+
