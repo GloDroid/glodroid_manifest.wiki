@@ -14,6 +14,6 @@ extend coverage, etc.
 
 Thank you for your time.
 
-Please send funds to r.stratiienko@gmail.com
+You can send funds to r.stratiienko@gmail.com
  using [![Donate](https://img.shields.io/badge/PayPal-green.svg)](https://www.paypal.com/)
 
