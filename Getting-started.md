@@ -1,4 +1,4 @@
-### This page is outdated. Please refer to https://github.com/GloDroid/glodroid_manifest/blob/master/README.md
+### This page is outdated. Please refer to https://github.com/GloDroid/glodroid_manifest/blob/v2.0/README.md
 
 #### Contents
 - [Hardware](#Hardware)
