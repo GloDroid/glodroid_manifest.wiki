@@ -39,14 +39,9 @@ and to help Android community in general by making cheap, easy-to-start platform
 ## Goals
 
 The goals of this project are:
-- Provide a cheap platform with up-to-date Android for easier prototyping, learning and researching.
+- Provide a cheap platform with up-to-date Android for easier prototyping, learning, and researching.
 - Make it easy to start, reduce steps to build and deploy Android on your board
 as much as possible. No need to build kernel separately, download external binaries
 and fiddle with putting them in a correct place, etc.
 - Upstream everything we could upstream in order to help community.
 
-## Further readings
-
-- [[Getting started]]
-- [[Project structure]]
-- [[Roadmap]]
