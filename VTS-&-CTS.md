@@ -61,6 +61,8 @@ atest \
 atest \
   CtsOpenGLTestCases \
   CtsDeqpTestCases \
+
+atest  CtsDeqpTestCases -- --module-arg 'CtsDeqpTestCases:include-filter:dEQP-VK.wsi.android.*'
 ```
 
 ## Kernel features:
